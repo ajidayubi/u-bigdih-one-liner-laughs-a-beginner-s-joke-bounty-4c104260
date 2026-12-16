@@ -14,6 +14,8 @@ LINE = (
 
 
 def main():
+    # The grader reads /output/entry.txt; the variable only lets a
+    # local test write somewhere harmless instead.
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
